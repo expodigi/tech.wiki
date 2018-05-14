@@ -16,6 +16,7 @@ Installed evaporative coolers are mostly for commercial or industrial areas. The
 
 5) The Differences Between Portable Air Coolers & Fans & Air Conditioners
 Summer is coming; what will you buy? Air Cooler, AC system or fan presents you with options worth considering during summer. Even so, it is important that you choose the right device because each one has its own pros and cons. Here a comparison list to check:
+![portable swamp cooler](https://2.bp.blogspot.com/---4ldNNCZZs/WvkCGLQlmyI/AAAAAAAAA8g/x7JmrMKsSrQ-ElpAzQ_PMdwDCH71wkPvQCLcBGAs/s1600/vankool.png)
 
 6) Is there any shortcomings of using Swamp cooler?
 –Evaporative Cooling will increase the level of humidity inside homes, So we do no advise you to use them in areas of high humid climates. 
