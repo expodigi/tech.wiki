@@ -10,7 +10,7 @@ The temperature of the air coming out of the air cooler depends on air temperatu
 
 4) Types of Air Cooler
 1- Portable Evaporative Coolers
-The good point to the portable air coolers is their portability. Most of them have wheels that you can strategically cool any area, as you require. 
+The good point to the [portable air coolers](https://vankool.com/blogs/how-to-choose-the-best-air-cooler/) is their portability. Most of them have wheels that you can strategically cool any area, as you require. 
 2- Installed Evaporative Coolers
 Installed evaporative coolers are mostly for commercial or industrial areas. There are including window mounted air cooler, slide discharge air cooler and down discharge air cooler. 
 
